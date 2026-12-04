@@ -2,8 +2,8 @@ Practical 01: Network Hardware Identification, Configuration and Connectivity Tr
 A beginner-friendly practical guide and lab record for the Computer Networks laboratory, covering core networking hardware, configuration inspection, diagnostic commands, and structured connectivity troubleshooting for a small office Local Area Network (LAN).
 
 Student Details
-Name: Vishwanadhula Vennela
-Roll Number / ID: 25MVCSER0629
+Name: srishank patel
+Roll Number / ID: 25MVCSER0649
 Class / Section: CSE - B
 Course / Subject: Computer Networks
 Date of Performance: 20-11-2026
